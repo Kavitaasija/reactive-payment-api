@@ -1,7 +1,11 @@
 plugins {
     java
+    id ("jacoco-report-aggregation")
+    id ("checkstyle")
+    id ("java-library")
     id("org.springframework.boot") version "3.5.7"
     id("io.spring.dependency-management") version "1.1.7"
+    id("io.freefair.lombok") version "8.6"
 }
 
 group = "org.pay.engine"
